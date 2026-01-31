@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+}
+body {
+    background-image: linear-gradient( 107.4deg,  rgba(255,242,239,1) 11.1%, rgba(255,219,182,1) 37.5%, rgba(247,165,165,1) 54.3%, rgba(26,42,79,1) 84.3% );
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.container{
+background-image: linear-gradient( 177.6deg,  rgb(17, 7, 64) 15.3%, rgb(110, 108, 195) 91.3% );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+    height: 400px;
+    width: 400px;
+    border-radius: 12px;
+    box-shadow: 2px 4px 8px 12px rgba(0,0,0,0.2);
+}
+
+
+.container h2{
+     font-weight: normal;
+    font-size: 40px;
+    color: white;
+}
+
+.container input {
+    width: 300px;
+    height: 55px;
+    border-radius: 8px;
+    border: none;
+    text-align: center;
+    font-size: 16px;
+}
+
+.container button {
+    padding: 14px 18px;
+    border: none;
+    border-radius: 12px;
+    background-color: rgb(38, 19, 77);
+    color: white;
+    font-size: 22px;
+}
+
+.container .result {
+    padding: 12px;
+}
